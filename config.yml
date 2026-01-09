@@ -1,0 +1,39 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/img/uploads"
+public_folder: "/assets/img/uploads"
+
+i18n:
+  structure: multiple_folders
+  locales: [ru, en, mn, zh]
+  default_locale: ru
+
+collections:
+  - name: "site"
+    label: "Site content"
+    i18n: true
+    files:
+      - label: "Texts & Settings"
+        name: "settings"
+        file: "data/{{locale}}/site.json"
+        format: "json"
+        i18n: true
+        fields:
+          - { label: "Brand name", name: "brand.name", widget: "string" }
+          - { label: "Tagline", name: "brand.tagline", widget: "string" }
+          - { label: "Phone (display)", name: "brand.phone", widget: "string" }
+          - { label: "Phone (raw)", name: "brand.phone_raw", widget: "string" }
+          - { label: "Telegram", name: "brand.telegram", widget: "string" }
+          - { label: "Address", name: "brand.address", widget: "string" }
+          - { label: "Near", name: "brand.near", widget: "string" }
+          - { label: "Hero title", name: "hero.h1", widget: "string" }
+          - { label: "Hero text", name: "hero.p", widget: "text" }
+          - { label: "Hero price", name: "hero.price", widget: "string" }
+          - label: "Highlights"
+            name: "highlights"
+            widget: "list"
+            fields:
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Text", name: "text", widget: "text" }

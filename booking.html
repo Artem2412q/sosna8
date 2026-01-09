@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content=""/>
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="/assets/css/styles.css"/>
+  <title></title>
+</head>
+<body>
+  <div class="fade-overlay" id="fadeOverlay" aria-hidden="true"></div>
+
+  <div id="header"></div>
+
+  
+<main class="section">
+  <div class="container">
+    <div class="grid cols-2">
+      <div class="card pad reveal">
+        <div class="pill">🗓️ <span data-i18n="booking.title"></span></div>
+        <h1 class="h2" data-i18n="booking.title"></h1>
+        <p class="p" data-i18n="booking.subtitle"></p>
+
+        <div style="height:14px"></div>
+        <div class="card pad soft" style="border-color: rgba(255,255,255,.10)">
+          <div class="grid cols-2" style="gap:10px">
+            <div>
+              <small>Сутки</small><br/>
+              <b>2 500 ₽</b>
+            </div>
+            <div>
+              <small>Баня‑бочка</small><br/>
+              <b>от 1 000 ₽/час (мин. 3 часа)</b>
+            </div>
+          </div>
+          <div style="height:10px"></div>
+          <small>Бронь без предоплаты. Мы подтвердим заявку в Telegram/по телефону.</small>
+        </div>
+
+        <div style="height:14px"></div>
+        <div class="card pad soft" style="border-color: rgba(255,255,255,.10)">
+          <b>Расчёт</b>
+          <div style="height:10px"></div>
+          <div class="kv"><b>Ночей</b><span id="calcNights">—</span></div>
+          <div class="kv"><b>Итого</b><span id="calcPrice">—</span></div>
+        </div>
+
+        <div style="height:14px"></div>
+        <div class="btn-row">
+          <a class="btn" href="tel:89770218843">📞 <span data-i18n="cta.call"></span></a>
+          <a class="btn" href="https://t.me/artem_myuu" target="_blank" rel="noopener">💬 <span data-i18n="cta.tg"></span></a>
+        </div>
+      </div>
+
+      <div class="card pad reveal">
+        <h2 class="h2" style="margin-top:0">Форма бронирования</h2>
+
+        <form class="form" id="bookingForm" name="booking" method="POST" data-netlify="true" action="/">
+          <input type="hidden" name="form-name" value="booking"/>
+
+          <div class="form-row">
+            <div class="field">
+              <label data-i18n="booking.fields.name"></label>
+              <input type="text" name="name" required/>
+            </div>
+            <div class="field">
+              <label data-i18n="booking.fields.phone"></label>
+              <input type="tel" name="phone" placeholder="+7..." required/>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label data-i18n="booking.fields.checkin"></label>
+              <input type="date" name="checkin" required/>
+            </div>
+            <div class="field">
+              <label data-i18n="booking.fields.checkout"></label>
+              <input type="date" name="checkout" required/>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label data-i18n="booking.fields.guests"></label>
+              <select name="guests" required>
+                <option value="1">1</option><option value="2">2</option>
+                <option value="3">3</option><option value="4">4</option>
+              </select>
+            </div>
+            <div class="field">
+              <label data-i18n="booking.fields.pets"></label>
+              <select name="pets">
+                <option value="no" data-i18n="booking.pets_no"></option>
+                <option value="yes" data-i18n="booking.pets_yes"></option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Баня‑бочка (по запросу)</label>
+            <select name="sauna">
+              <option value="no">Не нужно</option>
+              <option value="yes">Нужно (укажу в комментарии)</option>
+            </select>
+            <small>Цена: от 1 000 ₽/час, минимум 3 часа.</small>
+          </div>
+
+          <div class="field">
+            <label data-i18n="booking.fields.comment"></label>
+            <textarea name="comment" placeholder="Например: хочу баню 3 часа, приедем после 18:00"></textarea>
+          </div>
+
+          <button class="btn primary full" type="submit">🗓️ <span data-i18n="booking.submit"></span></button>
+          <small>Нажимая “Отправить”, вы соглашаетесь, что мы свяжемся с вами для подтверждения брони.</small>
+        </form>
+      </div>
+    </div>
+  </div>
+</main>
+
+
+  <div id="footer"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <b id="toastTitle">—</b>
+    <p id="toastText">—</p>
+  </div>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>

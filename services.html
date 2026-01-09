@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content=""/>
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="/assets/css/styles.css"/>
+  <title></title>
+</head>
+<body>
+  <div class="fade-overlay" id="fadeOverlay" aria-hidden="true"></div>
+
+  <div id="header"></div>
+
+  
+<main class="section">
+  <div class="container">
+    <div class="card pad reveal">
+      <h1 class="h2" data-i18n="nav.services"></h1>
+      <p class="p">Баня‑бочка и активности рядом — под запрос. Напишите в Telegram, и мы всё расскажем.</p>
+    </div>
+
+    <div style="height:18px"></div>
+
+    <div class="grid cols-2">
+      <div class="card pad reveal">
+        <div class="h2" data-i18n="sauna.title"></div>
+        <p class="p" data-i18n="sauna.text"></p>
+        <div style="height:12px"></div>
+        <div class="badge" data-i18n="sauna.price"></div>
+        <div style="height:14px"></div>
+        <a class="btn" href="https://t.me/artem_myuu" target="_blank" rel="noopener">💬 <span data-i18n="cta.tg"></span></a>
+      </div>
+
+      <div class="card pad reveal">
+        <div class="h2" data-i18n="activities.title"></div>
+        <div style="height:12px"></div>
+        <div class="grid cols-2" id="activities"></div>
+        <div style="height:14px"></div>
+        <small>Доступность активностей зависит от сезона и погоды.</small>
+      </div>
+    </div>
+  </div>
+</main>
+
+
+  <div id="footer"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <b id="toastTitle">—</b>
+    <p id="toastText">—</p>
+  </div>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>

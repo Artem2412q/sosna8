@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content=""/>
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="/assets/css/styles.css"/>
+  <title></title>
+</head>
+<body>
+  <div class="fade-overlay" id="fadeOverlay" aria-hidden="true"></div>
+
+  <div id="header"></div>
+
+  
+<main class="section">
+  <div class="container">
+    <div class="grid cols-2">
+      <div class="card pad reveal">
+        <h1 class="h2" data-i18n="contacts.title"></h1>
+        <p class="p" data-i18n="contacts.call_text"></p>
+        <div style="height:14px"></div>
+        <div class="btn-row">
+          <a class="btn primary" href="tel:89770218843">📞 <span data-bind="phone"></span></a>
+          <a class="btn" href="https://t.me/artem_myuu" target="_blank" rel="noopener">💬 <span data-i18n="cta.tg"></span></a>
+        </div>
+        <div style="height:12px"></div>
+        <small data-bind="address"></small>
+
+        <div style="height:18px"></div>
+        <div class="card pad soft" style="border-color: rgba(255,255,255,.10)">
+          <b data-i18n="contacts.callback_title"></b>
+          <div style="height:6px"></div>
+          <small data-i18n="contacts.callback_text"></small>
+          <div style="height:12px"></div>
+
+          <form class="form" id="callbackForm" name="callback" method="POST" data-netlify="true" action="/">
+            <input type="hidden" name="form-name" value="callback"/>
+            <div class="field">
+              <label data-i18n="booking.fields.phone"></label>
+              <input type="tel" name="phone" placeholder="+7..." required/>
+            </div>
+            <div class="field">
+              <label data-i18n="booking.fields.comment"></label>
+              <textarea name="comment" placeholder="Дата/вопрос (по желанию)"></textarea>
+            </div>
+            <button class="btn primary full" type="submit">☎️ <span data-i18n="contacts.callback_submit"></span></button>
+          </form>
+        </div>
+      </div>
+
+      <div class="card pad reveal">
+        <div class="h2" data-i18n="location.title"></div>
+        <p class="p" data-i18n="location.text"></p>
+        <div style="height:12px"></div>
+        <div class="card pad soft" style="border-color: rgba(255,255,255,.10)">
+          <b data-bind="address"></b>
+          <div style="height:8px"></div>
+          <small data-bind="near"></small>
+        </div>
+        <div style="height:12px"></div>
+        <div class="btn-row">
+          <a class="btn" id="openYandex" target="_blank" rel="noopener">🧭 <span data-i18n="location.open_yandex"></span></a>
+          <a class="btn" id="openGoogle" target="_blank" rel="noopener">🧭 <span data-i18n="location.open_google"></span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+
+  <div id="footer"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <b id="toastTitle">—</b>
+    <p id="toastText">—</p>
+  </div>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>

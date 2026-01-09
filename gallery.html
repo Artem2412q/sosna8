@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content=""/>
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="/assets/css/styles.css"/>
+  <title></title>
+</head>
+<body>
+  <div class="fade-overlay" id="fadeOverlay" aria-hidden="true"></div>
+
+  <div id="header"></div>
+
+  
+<main class="section">
+  <div class="container">
+    <div class="card pad reveal">
+      <h1 class="h2" data-i18n="gallery.title"></h1>
+      <p class="p" data-i18n="gallery.text"></p>
+    </div>
+
+    <div style="height:18px"></div>
+
+    <div class="grid cols-2">
+      <div class="card pad reveal">
+        <div class="hero-visual" style="min-height:320px">
+          <div class="label pill">Sosna 8 • Gallery</div>
+        </div>
+        <div style="height:12px"></div>
+        <small>Добавьте реальные фото — и блоки автоматически станут в разы сильнее.</small>
+      </div>
+
+      <div class="card pad reveal">
+        <div class="h3" data-i18n="gallery.shotlist_title"></div>
+        <div style="height:10px"></div>
+        <div id="shotlist"></div>
+        <div style="height:14px"></div>
+        <a class="btn primary" href="./booking.html">🗓️ <span data-i18n="nav.book"></span></a>
+      </div>
+    </div>
+  </div>
+</main>
+
+
+  <div id="footer"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <b id="toastTitle">—</b>
+    <p id="toastText">—</p>
+  </div>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>

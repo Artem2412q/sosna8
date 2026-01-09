@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content=""/>
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="/assets/css/styles.css"/>
+  <title></title>
+</head>
+<body>
+  <div class="fade-overlay" id="fadeOverlay" aria-hidden="true"></div>
+
+  <div id="header"></div>
+
+  
+<main class="section">
+  <div class="container">
+    <div class="card pad reveal">
+      <h1 class="h2" data-i18n="nav.prices"></h1>
+      <p class="p">Barn House • 4 домика • 1–4 гостя</p>
+    </div>
+
+    <div style="height:18px"></div>
+
+    <div class="grid cols-2">
+      <div class="card pad reveal">
+        <div class="h3">Barn House</div>
+        <div class="badge">2 500 ₽ / сутки</div>
+        <div style="height:12px"></div>
+        <ul class="list" id="priceIncludes">
+          <li>Душ, кухня, Wi‑Fi</li>
+          <li>Мангальная зона</li>
+          <li>Бронь без предоплаты</li>
+          <li>Без залога</li>
+        </ul>
+        <div style="height:14px"></div>
+        <a class="btn primary" href="./booking.html">🗓️ <span data-i18n="nav.book"></span></a>
+      </div>
+
+      <div class="card pad reveal">
+        <div class="h3" data-i18n="sauna.title"></div>
+        <div class="badge" data-i18n="sauna.price"></div>
+        <div style="height:12px"></div>
+        <p class="p" data-i18n="sauna.text"></p>
+        <div style="height:14px"></div>
+        <small>Снегоход / квадроциклы / велосипеды / лыжи — уточняйте доступность и цены.</small>
+      </div>
+    </div>
+
+    <div style="height:18px"></div>
+
+    <div class="grid cols-2">
+      <div class="card pad reveal">
+        <div class="h3" data-i18n="rules.title"></div>
+        <div id="rules"></div>
+      </div>
+      <div class="card pad reveal">
+        <div class="h3">Контакты</div>
+        <p class="p" data-i18n="contacts.call_text"></p>
+        <div style="height:12px"></div>
+        <div class="btn-row">
+          <a class="btn" href="tel:89770218843">📞 <span data-bind="phone"></span></a>
+          <a class="btn" href="https://t.me/artem_myuu" target="_blank" rel="noopener">💬 Telegram</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+
+  <div id="footer"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <b id="toastTitle">—</b>
+    <p id="toastText">—</p>
+  </div>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>

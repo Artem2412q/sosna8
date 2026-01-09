@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content=""/>
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml"/>
+  <link rel="stylesheet" href="/assets/css/styles.css"/>
+  <title></title>
+</head>
+<body>
+  <div class="fade-overlay" id="fadeOverlay" aria-hidden="true"></div>
+
+  <div id="header"></div>
+
+  
+<main class="section">
+  <div class="container">
+    <div class="grid cols-2">
+      <div class="card pad reveal">
+        <div class="pill">🏡 4 × Barn House</div>
+        <h1 class="h2" data-i18n="cabins.title"></h1>
+        <p class="p" data-i18n="cabins.subtitle"></p>
+        <div style="height:14px"></div>
+
+        <div class="grid cols-2" style="gap:10px">
+          <div class="card pad soft" style="border-color: rgba(255,255,255,.10)">
+            <b data-i18n="cabins.details_title"></b>
+            <div style="height:10px"></div>
+            <ul class="list" id="cabinDetails"></ul>
+          </div>
+          <div class="card pad soft" style="border-color: rgba(255,255,255,.10)">
+            <b>✓</b>
+            <div style="height:10px"></div>
+            <ul class="list" id="cabinFeatures"></ul>
+          </div>
+        </div>
+
+        <div style="height:14px"></div>
+        <div class="btn-row">
+          <a class="btn primary" href="./booking.html">🗓️ <span data-i18n="nav.book"></span></a>
+          <a class="btn" href="tel:89770218843">📞 <span data-i18n="cta.call"></span></a>
+          <a class="btn" href="https://t.me/artem_myuu" target="_blank" rel="noopener">💬 <span data-i18n="cta.tg"></span></a>
+        </div>
+      </div>
+
+      <div class="card pad reveal">
+        <div class="hero-visual" style="min-height:360px">
+          <div class="label pill">Barn House • Sosna 8</div>
+        </div>
+        <div style="height:12px"></div>
+        <small data-i18n="gallery.text"></small>
+      </div>
+    </div>
+
+    <div style="height:18px"></div>
+
+    <div class="grid cols-3" id="highlights"></div>
+  </div>
+</main>
+
+<script type="module">
+  import { detectLangFromPath, loadSiteData } from "/assets/js/i18n.js";
+  (async ()=>{
+    const lang = detectLangFromPath();
+    const t = await loadSiteData(lang);
+    const details = document.getElementById("cabinDetails");
+    const feats = document.getElementById("cabinFeatures");
+    if(details) details.innerHTML = t.cabins.details.map(x=>`<li>${x}</li>`).join("");
+    if(feats) feats.innerHTML = t.cabins.features.map(x=>`<li>${x}</li>`).join("");
+  })();
+</script>
+
+
+  <div id="footer"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <b id="toastTitle">—</b>
+    <p id="toastText">—</p>
+  </div>
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>
